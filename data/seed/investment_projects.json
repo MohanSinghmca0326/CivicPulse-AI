@@ -1,0 +1,58 @@
+[
+  {
+    "id": "INV-PUNE-WTR-2025",
+    "project_name": "Peri-Urban Water Main Augmentation",
+    "region_id": "REG-IND-MH-PUNE-01",
+    "category": "water",
+    "budget_usd": 12500000.0,
+    "status": "planned",
+    "planned_start": "2026-11-01",
+    "planned_completion": "2027-12-31",
+    "expected_capacity_addition": "+15,000 m3/day treated water",
+    "coverage_area": "Pune Peri-Urban Ward 10-15",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "INV-CHEN-SAN-2026",
+    "project_name": "North Chennai Stormwater Canal Modernization",
+    "region_id": "REG-IND-TN-CHEN-01",
+    "category": "sanitation",
+    "budget_usd": 24000000.0,
+    "status": "active",
+    "planned_start": "2026-03-15",
+    "planned_completion": "2027-09-30",
+    "expected_capacity_addition": "+65,000 households flood protection",
+    "coverage_area": "Chennai North Vyasarpadi Basin",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "INV-ONG-WTR-2026",
+    "project_name": "Ongole Desalination & RO Water Grid",
+    "region_id": "REG-IND-AP-ONG-01",
+    "category": "water",
+    "budget_usd": 14500000.0,
+    "status": "proposed",
+    "planned_start": "2026-10-01",
+    "planned_completion": "2028-03-31",
+    "expected_capacity_addition": "+25 RO clean drinking stations",
+    "coverage_area": "Ongole Coastal Sector Wards",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "INV-DEL-TRN-2026",
+    "project_name": "South Delhi Electric Bus Rapid Corridor",
+    "region_id": "REG-IND-DL-DEL-01",
+    "category": "transportation",
+    "budget_usd": 32000000.0,
+    "status": "active",
+    "planned_start": "2026-01-15",
+    "planned_completion": "2027-06-30",
+    "expected_capacity_addition": "+120 zero-emission electric buses",
+    "coverage_area": "Sangam Vihar & Outer Ring Road",
+    "is_synthetic": true,
+    "is_demo": true
+  }
+]

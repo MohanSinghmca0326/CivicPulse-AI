@@ -1,0 +1,99 @@
+[
+  {
+    "id": "IND-KANP-HC-01",
+    "region_id": "REG-IND-UP-KANP-02",
+    "category": "healthcare",
+    "current_capacity_pct": 28.0,
+    "demand_index": 92.0,
+    "coverage_ratio_pct": 32.0,
+    "gap_score": 0.82,
+    "category_specific_metrics": {
+      "hospital_capacity_beds_per_1k": 0.45,
+      "doctor_density_per_10k": 2.1,
+      "coverage_score": 0.32
+    },
+    "last_assessed": "2026-Q2",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "IND-KANP-ELEC-01",
+    "region_id": "REG-IND-UP-KANP-02",
+    "category": "electricity",
+    "current_capacity_pct": 45.0,
+    "demand_index": 85.0,
+    "coverage_ratio_pct": 50.0,
+    "gap_score": 0.65,
+    "category_specific_metrics": {
+      "grid_uptime_pct": 68.0,
+      "substation_load_factor": 0.92
+    },
+    "last_assessed": "2026-Q2",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "IND-PUNE-WTR-01",
+    "region_id": "REG-IND-MH-PUNE-01",
+    "category": "water",
+    "current_capacity_pct": 42.0,
+    "demand_index": 88.0,
+    "coverage_ratio_pct": 48.0,
+    "gap_score": 0.68,
+    "category_specific_metrics": {
+      "clean_water_access_pct": 48.0,
+      "supply_reliability_hours_per_day": 4.5
+    },
+    "last_assessed": "2026-Q2",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "IND-CHEN-SAN-01",
+    "region_id": "REG-IND-TN-CHEN-01",
+    "category": "sanitation",
+    "current_capacity_pct": 38.0,
+    "demand_index": 87.0,
+    "coverage_ratio_pct": 41.0,
+    "gap_score": 0.74,
+    "category_specific_metrics": {
+      "drainage_coverage_pct": 41.0,
+      "pumping_station_capacity": 0.38
+    },
+    "last_assessed": "2026-Q2",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "IND-ONG-WTR-01",
+    "region_id": "REG-IND-AP-ONG-01",
+    "category": "water",
+    "current_capacity_pct": 32.0,
+    "demand_index": 91.0,
+    "coverage_ratio_pct": 35.0,
+    "gap_score": 0.79,
+    "category_specific_metrics": {
+      "clean_water_access_pct": 35.0,
+      "desalination_capacity": 0.28
+    },
+    "last_assessed": "2026-Q2",
+    "is_synthetic": true,
+    "is_demo": true
+  },
+  {
+    "id": "IND-DEL-TRN-01",
+    "region_id": "REG-IND-DL-DEL-01",
+    "category": "transportation",
+    "current_capacity_pct": 52.0,
+    "demand_index": 78.0,
+    "coverage_ratio_pct": 55.0,
+    "gap_score": 0.55,
+    "category_specific_metrics": {
+      "transit_coverage_pct": 55.0,
+      "average_commute_time_mins": 70.0
+    },
+    "last_assessed": "2026-Q2",
+    "is_synthetic": true,
+    "is_demo": true
+  }
+]
